@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TravelSmart</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="guides">Guides</string>
+    <string name="safety">Safety</string>
+    <string name="tip">Travel Tip</string>
+    <string name="notifs">Notifications</string>
+    <string name="profile">Profile</string>
+    <string name="emergency">Emergency</string>
+    <string name="hotline">Emergency Hotline</string>
+    <string name="embassy">Embassy &amp; Consulates</string>
+    <string name="trustedGuides">Trusted Local Guides</string>
+    <string name="greeting">Good morning, Nath!</string>
+    <string name="urgent">Urgent</string>
+    <string name="recent">Recent</string>
+    <string name="earlier">Earlier</string>
+    <string name="nath">Nimsara Nath</string>
+    <string name="achievements">Achievements</string>
+    <string name="where">Where would you like to go?</string>
+    <string name="popular">Popular Destinations</string>
+    <string name="safetyAlerts">Safety Alerts &amp; Tips</string>
+    <string name="about">About</string>
+    <string name="paris">Paris, France</string>
+    <string name="tokyo">Tokyo, Japan</string>
+    <string name="newyork">New York, USA</string>
+    <string name="london">London, UK</string>
+    <string name="dubai">Dubai, UAE</string>
+</resources>
